@@ -170,7 +170,6 @@ Job listings **we own**, pushed in directly (e.g. via CSV).
 | `created_at` | Import timestamp |
 | `last_updated` | Updated on every write |
 
-[Reference: How to populate DEMAND_SNAPSHOTS table everyday ](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/How-to-Populate-DEMAND_SNAPSHOTS-table(Daily-Batch))
 
 > Adzuna postings only sit in the cache briefly, but CSV postings must be **stored permanently**, so a separate table is required. `FAVOURITE_JOBS` can't be reused because it's per-user data.
 
@@ -195,3 +194,7 @@ So decide up front how the frontend (`JobList.js`) **merges** them:
 1. **User data is one-to-many** — one USERS row owns many FAVOURITE_JOBS and SAVED_SEARCHES rows.
 2. **Analytics stands alone** — DEMAND_SNAPSHOTS has no user link; it's global data built by a daily job.
 3. **Adzuna postings are cached, not modeled** — the DB only holds data you own. Only CSV postings are stored, in `JOB_POSTINGS`.
+
+[Reference: How to populate DEMAND_SNAPSHOTS table everyday ](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/How-to-Populate-DEMAND_SNAPSHOTS-table(Daily-Batch))
+[Reference: Choosing a Database Engine](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/Choosing-a-Database-Engine)
+
