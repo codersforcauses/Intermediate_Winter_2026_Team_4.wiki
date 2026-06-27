@@ -170,7 +170,7 @@ Job listings **we own**, pushed in directly (e.g. via CSV).
 | `created_at` | Import timestamp |
 | `last_updated` | Updated on every write |
 
-[Reference: How to populate DEMAND_SNAPSHOTS table everyda ](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/How-to-Populate-DEMAND_SNAPSHOTS-table(Daily-Batch))
+[Reference: How to populate DEMAND_SNAPSHOTS table everyday ](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/How-to-Populate-DEMAND_SNAPSHOTS-table(Daily-Batch))
 
 > Adzuna postings only sit in the cache briefly, but CSV postings must be **stored permanently**, so a separate table is required. `FAVOURITE_JOBS` can't be reused because it's per-user data.
 
