@@ -1,4 +1,4 @@
-# Job-Demand Dashboard — Database Design
+# Job-Demand Dashboard : Database Design
 
 > Django + Next.js · Adzuna API
 >
