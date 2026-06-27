@@ -196,5 +196,6 @@ So decide up front how the frontend (`JobList.js`) **merges** them:
 3. **Adzuna postings are cached, not modeled** — the DB only holds data you own. Only CSV postings are stored, in `JOB_POSTINGS`.
 
 [Reference: How to populate DEMAND_SNAPSHOTS table everyday ](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/How-to-Populate-DEMAND_SNAPSHOTS-table(Daily-Batch))
+
 [Reference: Choosing a Database Engine](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/Choosing-a-Database-Engine)
 
