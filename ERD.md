@@ -155,7 +155,7 @@ Example rows:
 | Python | 142 | 2026-06-24 |
 | Java | 98 | 2026-06-24 |
 | Python | 145 | 2026-06-25 |
-
+[Reference: How to populate DEMAND_SNAPSHOTS table everyda ](https://github.com/codersforcauses/Intermediate_Winter_2026_Team_4/wiki/How-to-Populate-DEMAND_SNAPSHOTS-table(Daily-Batch))
 ### JOB_POSTINGS (new)
 Job listings **we own**, pushed in directly (e.g. via CSV).
 
